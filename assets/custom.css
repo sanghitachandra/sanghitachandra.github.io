@@ -1,0 +1,32 @@
+
+/* Personal website styling */
+
+:root {
+  --accent-color: #315b7d;
+}
+
+/* Headings */
+h1, h2, h3 {
+  letter-spacing: -0.02em;
+}
+
+/* Main content */
+.page-content {
+  line-height: 1.75;
+}
+
+/* Links */
+a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+/* Profile image */
+.profile img {
+  border-radius: 12px;
+}
+
+/* Publication spacing */
+.publications {
+  line-height: 1.65;
+}
