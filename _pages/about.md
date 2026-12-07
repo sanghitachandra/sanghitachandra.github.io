@@ -27,7 +27,15 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+Sanghita Chandra
+
+I am a postdoctoral researcher at the Max Planck Institute for Solar System Research (MPS), Germany, working in the field of solar physics.
+
+My research focuses on the dynamics and evolution of fine-scale structures in the solar atmosphere, particularly spicules. These dynamic, jet-like structures extend from the solar chromosphere into the upper atmosphere and may play an important role in the transport of mass and energy into the solar corona.
+
+I use radiative magnetohydrodynamic (rMHD) simulations and synthetic observations to investigate their three-dimensional structure, formation mechanisms, dynamics, and heating. By connecting numerical simulations with high-resolution observations, I aim to better understand the role of these structures in the mass and energy balance of the solar atmosphere.
+
+Research interests: Solar atmospheric dynamics, spicules, chromospheric heating, magnetic reconnection, radiative MHD simulations, and solar magnetism.
 
 Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
 
