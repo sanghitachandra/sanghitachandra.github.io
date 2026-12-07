@@ -7,8 +7,8 @@ first_name: Sanghita
 last_name: Chandra
 contact_note: >
   You can even add a little note about which of these is the best way to reach you.
-description: > # the ">" symbol means to ignore newlines until "footer_text:"
-Solar physicist studying the dynamics and evolution
+description: >
+  Solar physicist studying the dynamics and evolution
   of fine-scale structures in the solar atmosphere. 
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a>
