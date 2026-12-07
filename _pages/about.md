@@ -37,6 +37,6 @@ I use radiative magnetohydrodynamic (rMHD) simulations and synthetic observation
 
 Research interests: Solar atmospheric dynamics, spicules, chromospheric heating, magnetic reconnection, radiative MHD simulations, and solar magnetism.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+Justus-von-Liebig-weg 3 / 37077 Gottingen / Office 101: 378. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
 
 Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
