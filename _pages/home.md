@@ -8,22 +8,20 @@ permalink: /
 <p class="home-hero-sub">{{ site.title }}, {{ site.institution }}</p>
 
 <div class="chip-container" markdown="0">
-<a href="{{ '/research' | relative_url }}" class="chip">Quantum Electrodynamics</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Path Integrals</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Superfluidity</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Parton Model</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Quantum Computing</a>
-<a href="{{ '/research' | relative_url }}" class="chip">Nanotechnology</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Solar physics</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Solar atmosphere</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Radiative Transfer</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Magnetohydrodynamics</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Spicules</a>
+<a href="{{ '/research' | relative_url }}" class="chip">Solar dynamo</a>
 </div>
 
-Theoretical physics is a branch of physics that focuses on the development of mathematical models and theories to understand and explain natural phenomena.
-It plays a crucial role in our understanding of the fundamental laws of the universe and the fundamental particles that make up all matter.
-Research in theoretical physics helps us to make predictions about how the universe works and to test these predictions through experiments.
+Solar physics is a branch of astrophysics that focuses on understanding the physical processes governing the Sun, from its interior to its outer atmosphere. It combines theoretical models, numerical simulations, and observations to investigate the dynamics, structure, and evolution of the solar atmosphere. Research in solar physics helps us understand fundamental processes such as magnetic field evolution, plasma dynamics, energy transport, and heating, while providing insights into phenomena such as solar flares, coronal heating, and the origin of the solar wind.
 
-<div class="callout callout-success" markdown="0">
-<div class="callout-title">{% include icon.html name="award" class="callout-icon" %} Nobel Prize in Physics, 1965</div>
-<p>Awarded the Nobel Prize jointly with Julian Schwinger and Shin'ichiro Tomonaga for fundamental work in quantum electrodynamics, with deep-ploughing consequences for the physics of elementary particles.</p>
-</div>
+#<div class="callout callout-success" markdown="0">
+#<div class="callout-title">{% include icon.html name="award" class="callout-icon" %} Nobel Prize in Physics, 1965</div>
+#<p>Awarded the Nobel Prize jointly with Julian Schwinger and Shin'ichiro Tomonaga for fundamental work in quantum electrodynamics, with deep-#ploughing consequences for the physics of elementary particles.</p>
+#</div>
 
 <div class="banner-frame" markdown="0">
 <img src="{{ '/images/banner.webp' | relative_url }}" alt="Feynman diagrams" width="1400" height="449" loading="lazy">
@@ -42,7 +40,4 @@ Research in theoretical physics helps us to make predictions about how the unive
 
 ## About me
 
-I am a physicist working in the field of quantum mechanics and quantum electrodynamics.
-I received my undergraduate degree in physics from the Massachusetts Institute of Technology (MIT) in 1939 and went on to earn my PhD from Princeton University in 1942.
-After completing my doctoral studies, I worked on the Manhattan Project, where I helped develop the first atomic bombs.
-After the war, I returned to academia, holding teaching and research positions at Cornell and now at the California Institute of Technology.
+My research focuses on understanding the dynamics and evolution of the Sun's atmosphere, particularly the fine-scale structures that shape its complex behaviour. I use realistic radiative magnetohydrodynamic (rMHD) simulations, alongside high-resolution observations, to investigate how these structures form, evolve, and transport energy through the solar atmosphere. In particular, I study spicules, dynamic, jet-like features in the chromosphere, to understand their role in heating the upper atmosphere and contributing to the solar corona. Through my work, I aim to understand the physical processes behind these small-scale features and understand how they fit into the bigger picture of solar atmospheric dynamics and heating.
