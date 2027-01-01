@@ -50,7 +50,7 @@ nav_pages:
   - name: about
   - name: publications
    - name: talks
-    label: Conference Presentations
+    label: "Conference Presentations"
   - name: research
   - name: teaching
 
