@@ -33,7 +33,7 @@ permalink: /about/
 
 {% if site.data.awards %}
 <div class="section-card">
-<h3>Fellowships and honors</h3>
+<h3>Awards, fellowships and honors</h3>
 <ul>
 {% for award in site.data.awards %}
 <li>{{ award.name | replace: "-","&#8211;" }}</li>
