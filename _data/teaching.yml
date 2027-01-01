@@ -2,20 +2,23 @@
 # Each entry needs: course, title
 # Optional: term, role, url, description
 
-- course: Physics 1, 2, 3
-  title: The Feynman Lectures on Physics
-  term: 1961-63
-  url: https://www.feynmanlectures.caltech.edu/
+- course: Master's course on Solar System Physics
+  title: The Sun and Heliosphere - Photosphere
+  term: 2025
+  role: Tutor
 
-- course: Physics 219
-  title: Quantum Computing
-  term: 1986
+- course: Master's course on Solar System Physics
+  title: The Sun and Heliosphere - Chromsphere
+  term: 2024
+  role: Tutor
 
-- course: Graduate Seminar
-  title: Quantum Electrodynamics
-  term: 1953-88
+- course: Computer Science 2201
+  title: Introduction to python computation
+  term: 2022
+  role: Teaching Assistant
 
-- course: Physics X
-  title: Informal undergraduate Q&A sessions
-  term: 1961-78
-  description: Weekly sessions where undergraduates could ask about anything in physics.
+- course: Physics PH3101
+  title: Classical mechanics
+  term: 2021
+  role: Teaching Assistant
+
