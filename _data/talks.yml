@@ -3,57 +3,50 @@
 # Optional: location, date (free text, e.g. "11 December"), type (invited or contributed;
 #           anything other than invited is listed as contributed), url, slides, video
 
-- title: Personal observations on the reliability of the Shuttle
-  event: Rogers Commission
-  location: Washington, D.C.
-  year: 1986
+- title: Understanding the Solar Chromosphere's fine structure - Bridging MURaM Simulations and Observations
+  event: Udaipur Solar Observatory Golden Jubilee conference
+  location: Udaipur, India
+  year: 2026
   type: invited
 
-- title: Simulating physics with computers
-  event: MIT Conference on Physics and Computation
-  year: 1981
-  type: invited
-  slides: https://example.com/slides
+- title: Solar Spicules - Insights from 3D radiative-MHD and Synthetic Diagnostics
+  event: Hinode 19 and Solar C Science Meeting
+  location: Nagoya, Japan
+  year: 2026
 
-- title: Difficulties in applying the variational principle to quantum field theories
-  event: Workshop on Variational Calculations in Quantum Field Theory
-  location: Wangerooge
-  year: 1987
+- title: Solar Spicules - Insights from 3D radiative-MHD and Synthetic Diagnostics
+  event: Solar MHD Conference
+  location: Coruna, Spain
+  year: 2026
 
-- title: Los Alamos from below
-  event: APS Annual Meeting
-  location: Santa Barbara
-  year: 1975
-  video: https://example.com/video
+- title: Spicules in MURaM - Statistics, Structure, and Driving
+  event: Solar Orbiter - IRIS - Aditya Joint Workshop
+  location: Berlin, Germany
+  year: 2026
 
-- title: The parton model
-  event: Third International Conference on High Energy Collisions
-  location: Stony Brook
-  year: 1970
+- title: Solar Spicules and RBEs/RREs in MURaM simulations
+  event: Hinode-18/IRIS-16 Meeting
+  location: London, UK
+  year: 2025
 
-- title: The development of the space-time view of quantum electrodynamics
-  event: Nobel Lecture
-  location: Stockholm
-  year: 1965
-  date: 11 December
-  type: invited
-  url: https://www.nobelprize.org/prizes/physics/1965/feynman/lecture/
+- title:  Probing chromospheric fine structures with an Hα proxy using MURaM
+  event: DPG Spring Meeting
+  location: Berlin, Germany
+  year: 2025
 
-- title: The relation of mathematics to physics
-  event: Cornell Messenger Lectures
-  year: 1964
+- title: Periodic behavior driven by meridional circulation during solar grand minima episodes
+  event: Space Climate Symposium 8 
+  location: Krakow, Poland
+  year: 2022
 
-- title: There's plenty of room at the bottom
-  event: Annual Meeting of the American Physical Society
-  location: Caltech
-  year: 1959
-  type: invited
+- title:  Persistence of Weak Magnetic Cycles During Solar Grand Minima Phases
+  event: 28th YSC on Astronomy and Space Physics
+  location: (online) Kyiv, Ukraine
+  year: 2022
 
-- title: The universal Fermi interaction
-  event: Rochester Conference on High Energy Physics
-  year: 1957
 
-- title: Atomic theory of liquid helium
-  event: International Conference on Theoretical Physics
-  location: Tokyo
-  year: 1953
+
+
+
+
+
