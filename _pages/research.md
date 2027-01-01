@@ -19,8 +19,8 @@ permalink: /research/
 <div class="research-card">
 <!-- <img src="{{ '/images/research/superfluidity.svg' | relative_url }}" class="research-thumb" width="400" height="200" alt="Superfluid helium"> -->
 <div class="research-body">
-<h2 class="research-title">H$\alpha$ proxy</h2>
-<p class="research-desc">Developing an efficient Hα wing proxy using non-equilibrium hydrogen populations from radiative MHD simulations with MURaM-ChE. Identifying and tracking dynamic chromospheric features through their signatures in the blue and red wings of the H{\alpha} line. Validating the proxy against detailed radiative transfer calculations and exploring its applications for large-scale statistical studies of spicules and related chromospheric features.
+<h2 class="research-title">Hα proxy</h2>
+<p class="research-desc">Developing an efficient Hα wing proxy using non-equilibrium hydrogen populations from radiative MHD simulations with MURaM-ChE. Identifying and tracking dynamic chromospheric features through their signatures in the blue and red wings of the Hα line. Validating the proxy against detailed radiative transfer calculations and exploring its applications for large-scale statistical studies of spicules and related chromospheric features.
 
 </p>
 </div>
