@@ -18,15 +18,6 @@ permalink: /
 
 Solar physics is a branch of astrophysics that focuses on understanding the physical processes governing the Sun, from its interior to its outer atmosphere. It combines theoretical models, numerical simulations, and observations to investigate the dynamics, structure, and evolution of the solar atmosphere. Research in solar physics helps us understand fundamental processes such as magnetic field evolution, plasma dynamics, energy transport, and heating, while providing insights into phenomena such as solar flares, coronal heating, and the origin of the solar wind.
 
-#<div class="callout callout-success" markdown="0">
-#<div class="callout-title">{% include icon.html name="award" class="callout-icon" %} Nobel Prize in Physics, 1965</div>
-#<p>Awarded the Nobel Prize jointly with Julian Schwinger and Shin'ichiro Tomonaga for fundamental work in quantum electrodynamics, with deep-#ploughing consequences for the physics of elementary particles.</p>
-#</div>
-
-#<div class="banner-frame" markdown="0">
-#<img src="{{ '/images/banner.webp' | relative_url }}" alt="Feynman diagrams" width="1400" height="449" loading="lazy">
-#<div class="banner-caption">Examples of Feynman diagrams. Feynman R., <em>The theory of positrons. Phys. Rev.</em> (1949)</div>
-#</div>
 
 {% capture selected %}{% bibliography --query @*[selected=true] %}{% endcapture %}
 {% if selected contains "pub-entry" %}
