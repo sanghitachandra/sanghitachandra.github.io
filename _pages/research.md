@@ -9,22 +9,24 @@ permalink: /research/
 <div class="research-grid">
 
 <div class="research-card">
-<img src="{{ '/images/research/qed.svg' | relative_url }}" class="research-thumb" width="400" height="200" alt="Feynman diagram">
+<!-- <img src="{{ '/images/research/qed.svg' | relative_url }}" class="research-thumb" width="400" height="200" alt="Feynman diagram"> -->
 <div class="research-body">
-<h2 class="research-title">Quantum Electrodynamics</h2>
-<p class="research-desc">Development of the path integral formulation of quantum mechanics and its application to quantum electrodynamics (QED). This work introduced Feynman diagrams as a powerful tool for calculating particle interactions, providing an intuitive visual representation of complex quantum processes.</p>
+<h2 class="research-title">Spicules</h2>
+<p class="research-desc">Investigating the three-dimensional structure, dynamics, and evolution of spicules. Exploring the connection between off-limb spicules and their on-disc counterparts, observed as rapid blueshifted and redshifted excursions (RBEs and RREs). Understanding the magnetic processes driving spicule formation and evolution, with particular emphasis on their connection to quasi-separatrix layers (QSLs).</p>
 </div>
 </div>
 
 <div class="research-card">
-<img src="{{ '/images/research/superfluidity.svg' | relative_url }}" class="research-thumb" width="400" height="200" alt="Superfluid helium">
+<!-- <img src="{{ '/images/research/superfluidity.svg' | relative_url }}" class="research-thumb" width="400" height="200" alt="Superfluid helium"> -->
 <div class="research-body">
-<h2 class="research-title">Superfluidity</h2>
-<p class="research-desc">Quantum mechanical explanation of the behavior of liquid helium near absolute zero. Using path integral methods, we developed a microscopic theory of the lambda transition and explained the energy spectrum of excitations in superfluid helium, including the roton minimum.</p>
+<h2 class="research-title">H{\alpha} proxy</h2>
+<p class="research-desc">Developing an efficient Hα wing proxy using non-equilibrium hydrogen populations from radiative MHD simulations with MURaM-ChE. Identifying and tracking dynamic chromospheric features through their signatures in the blue and red wings of the H{\alpha} line. Validating the proxy against detailed radiative transfer calculations and exploring its applications for large-scale statistical studies of spicules and related chromospheric features.
+
+</p>
 </div>
 </div>
 
-<div class="research-card">
+<!-- <div class="research-card">
 <img src="{{ '/images/research/partons.svg' | relative_url }}" class="research-thumb" width="400" height="200" alt="Parton model">
 <div class="research-body">
 <h2 class="research-title">Parton Model</h2>
@@ -54,6 +56,6 @@ permalink: /research/
 <h2 class="research-title">Weak Interactions</h2>
 <p class="research-desc">Development of the V-A theory of the weak interaction with Murray Gell-Mann. This theory correctly predicted the structure of weak decays and was later incorporated into the electroweak unification by Weinberg, Salam, and Glashow.</p>
 </div>
-</div>
+</div> -->
 
 </div>
