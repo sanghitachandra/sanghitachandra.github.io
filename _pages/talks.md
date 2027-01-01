@@ -1,5 +1,5 @@
 ---
-title: "Talks"
+title: "Conference presentations"
 layout: page
 permalink: /talks/
 ---
