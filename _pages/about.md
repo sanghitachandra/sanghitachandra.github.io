@@ -30,23 +30,24 @@ permalink: /about/
 </div>
 </div>
 
-{% if site.data.grants %}
+
+{% if site.data.awards %}
 <div class="section-card">
-<h3>Grants</h3>
+<h3>Fellowships and honors</h3>
 <ul>
-{% for grant in site.data.grants %}
-<li>{{ grant.name }}</li>
+{% for award in site.data.awards %}
+<li>{{ award.name | replace: "-","&#8211;" }}</li>
 {% endfor %}
 </ul>
 </div>
 {% endif %}
 
-{% if site.data.awards %}
+{% if site.data.grants %}
 <div class="section-card">
-<h3>Awards</h3>
+<h3>Funding awards</h3>
 <ul>
-{% for award in site.data.awards %}
-<li>{{ award.name | replace: "-","&#8211;" }}</li>
+{% for grant in site.data.grants %}
+<li>{{ grant.name }}</li>
 {% endfor %}
 </ul>
 </div>
